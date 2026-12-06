@@ -15,16 +15,16 @@
 
 ## 运行指令
 
-cnn
+cnn 猫狗分类
 ```
-python .\trains\cnn_eval.py --image D:\cat\cat.195.jpg
+python .\trains\cnn_eval.py --image .\datasets\cnn_dog_cat_classifier\cat\cat.0.jpg
 
  # 全部文件
-python .\trains\cnn_eval.py --image
+python .\trains\cnn_eval.py
 
 ```
 
-rnn
+rnn 英中翻译
 
 ```
 # 候选词 hw_04\datasets\rnn_translation\vocab.txt
