@@ -1,0 +1,10 @@
+# hw_04 纯 NumPy 手工实现 CNN 与 RNN —— 依赖清单
+#
+# 设计原则：不依赖任何深度学习框架（principle.md『最简化项目』要求），
+# 网络结构（core/layers/models）仅使用 NumPy；
+# Pillow 仅用于训练/评估脚本加载 jpg 数据集图像。
+#
+# 安装：pip install -r requirements.txt
+
+numpy>=1.24
+Pillow>=10.0
